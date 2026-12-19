@@ -127,6 +127,11 @@ Dataset: NASA Ames Prognostics Center of Excellence (PCoE) Li-ion Battery Aging 
 The original dataset is available through the
 [NASA Prognostics Data Repository](https://www.nasa.gov/ames/intelligent-systems/pcoe/datasets/)
 under Section 5, Batteries.
+If the official download is unavailable, the four required
+MATLAB files can also be obtained from this
+[third-party dataset mirror](https://github.com/changyeon99/Battery-Data-Set).
+The mirrored files have been verified against the SHA-256
+checksums listed below.
 
 Download and extract these four files into `data/` (or pass `--data-dir <path>` to scripts, or set `BATTERY_DATA_DIR=<path>` when running `pytest`):
 
