@@ -124,7 +124,9 @@ Raw `.mat` files and model checkpoints (`*.pt`) are excluded from this repositor
 
 Dataset: NASA Ames Prognostics Center of Excellence (PCoE) Li-ion Battery Aging Dataset (B. Saha and K. Goebel, 2007). See `data/README.txt` for experimental conditions.
 
-Official download link: https://phm-datasets.s3.amazonaws.com/NASA/5.+Battery+Data+Set.zip
+The original dataset is available through the
+[NASA Prognostics Data Repository](https://www.nasa.gov/ames/intelligent-systems/pcoe/datasets/)
+under Section 5, Batteries.
 
 Download and extract these four files into `data/` (or pass `--data-dir <path>` to scripts, or set `BATTERY_DATA_DIR=<path>` when running `pytest`):
 
