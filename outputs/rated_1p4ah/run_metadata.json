@@ -1,0 +1,30 @@
+{
+  "python": "3.13.7",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "numpy": "2.5.1",
+  "pandas": "3.0.0",
+  "scipy": "1.16.2",
+  "scikit_learn": "1.7.2",
+  "torch": "2.12.1+cpu",
+  "emd_signal": "1.9.0",
+  "eol_mode": "rated_1p4ah",
+  "failure_threshold_ah_test": 1.4,
+  "train_files": [
+    "B0005.mat",
+    "B0006.mat"
+  ],
+  "val_file": "B0007.mat",
+  "test_file": "B0018.mat",
+  "val_rul_censored": true,
+  "test_rul_censored": false,
+  "test_pre_crossing_cycles": 96,
+  "test_post_eol_cycles": 36,
+  "rul_scale_train_only": 124.0,
+  "seeds": [
+    42,
+    100,
+    2026
+  ],
+  "epochs": 80,
+  "patience": 20
+}

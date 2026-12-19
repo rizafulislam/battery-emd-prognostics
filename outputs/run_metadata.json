@@ -1,0 +1,24 @@
+{
+  "python": "3.13.7",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "numpy": "2.5.1",
+  "pandas": "3.0.0",
+  "torch": "2.12.1+cpu",
+  "scikit_learn": "1.7.2",
+  "eol_mode": "rated_1p4ah",
+  "train_files": [
+    "B0005.mat",
+    "B0006.mat"
+  ],
+  "val_file": "B0007.mat",
+  "test_file": "B0018.mat",
+  "val_rul_censored": true,
+  "rul_scale_train_only": 124.0,
+  "seeds": [
+    42,
+    100,
+    2026
+  ],
+  "epochs": 80,
+  "patience": 20
+}

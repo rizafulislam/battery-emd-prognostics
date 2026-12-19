@@ -1,0 +1,53 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Environment & secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.venv/
+venv/
+env/
+.pytest_cache/
+.ipynb_checkpoints/
+*.egg-info/
+dist/
+build/
+
+# ML artifacts & large caches
+*.ckpt
+*.pt
+*.tmp
+runs/
+wandb/
+mlruns/
+
+# External raw datasets (download separately; see README.md)
+data/*.mat
+
+# MATLAB & Simulink
+*.asv
+*.m~
+*.autosave
+*.original
+*.slxc
+*.mex*
+slprj/
+sfprj/
+codegen/

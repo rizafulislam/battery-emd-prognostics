@@ -1,0 +1,7 @@
+Method,Target,n_seeds,n_valid,MAE_mean,MAE_std,RMSE_mean,RMSE_std
+EMD + CNN,Capacity_Retention_pct_cycles_2_to_end,3,131,2.5581999965875255,0.22361220069818522,2.863906464396576,0.17687643975243222
+EMD + CNN + LSTM,Capacity_Retention_pct_cycles_2_to_end,3,131,4.780207875018295,1.1385525155761564,5.298966355505001,1.2667553837616443
+Persistence (prev measured capacity),Capacity_Retention_pct_cycles_2_to_end,1,131,0.7630539955038323,,1.218673377297403,
+Raw (No EMD) + CNN,Capacity_Retention_pct_cycles_2_to_end,3,131,3.871080750356077,2.30957038209305,4.237016888806261,2.1741241736835915
+Raw (No EMD) + CNN + LSTM,Capacity_Retention_pct_cycles_2_to_end,3,131,5.242126780884508,0.19326844232772908,5.865325535187432,0.6128629555448997
+Ridge (summary features),Capacity_Retention_pct_cycles_2_to_end,1,131,4.272395653920292,,4.397752707655227,
